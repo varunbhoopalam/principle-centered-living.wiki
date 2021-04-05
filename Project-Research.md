@@ -1,1 +1,1 @@
-foo
+The purpose of this page is to outline and document **hypothesis** and **assumptions**. I hope we continue to learn and test hypothesis, uncover assumptions, and grow our understanding of people's relationship with principled-living.

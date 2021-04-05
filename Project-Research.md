@@ -39,3 +39,6 @@ One inefficiency of journaling that an application could do better is presenting
 
 I think to be better than journaling, the app has to collect metadata on which values resonated with someone after a journaling session, i.e. which values did you live up to today? Over time, that data is powerful.
 
+Aside: I can see the regular reflection on living by your beliefs as a way to build the habit loop to help people come back to the app and help them live principle-centered lives. Additionally, I think the app can give coaching and the atmosphere to accomplish some of the other stuff that was listed above. Things like asking the user to close all other applications and tabs, prompting them to focus on their breath (meditate) for thirty seconds before starting, commit to a short time, like 10 minutes, where their only goal is to describe every single thing that is important to them. Then they could narrow it down to just 10 or something like that?
+
+Can I print a beautiful poster for someone to put on their wall of their principles and values? How does this fit with values changing over time? I think this will help people keep them more in mind. Perhaps, instead of a poster it can be a phone or desktop background as a reminder of values and to give immediate value to our users to get started.

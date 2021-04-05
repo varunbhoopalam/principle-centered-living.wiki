@@ -8,6 +8,8 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 
 * A Bayesian approach to value change will be more accurate to someone's actual values than being over-reactive to recent data
 
+* The biggest incentive to living a principle centered life is to be happy with your actions and decisions and be free of regret
+
 ### Assumptions
 
 * People want to live a principle-centered life
@@ -16,8 +18,14 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 
 * People's values change over time but their principles remain the same
 
+### Questions
 
-### Jumbled up notes/thoughts
+* How do we learn from each other about principled-living?
+
+* How do we help each other live principle-centered lives?
+
+
+### Jumbled up notes/thoughts - Probably can be turned into an assumption/hypothesis/question or deleted or moved somewhere else
 
 If you fail to live up to a value often, do you need to change or does your value need to change?
 
@@ -30,3 +38,4 @@ I think relying on email for the cue of a habit loop can be a great tool to use.
 One inefficiency of journaling that an application could do better is presenting back information in a meaningful, succinct way. For example, it can give someone clarity over how they've lived a principle over the last year over their own recollection/feelings.
 
 I think to be better than journaling, the app has to collect metadata on which values resonated with someone after a journaling session, i.e. which values did you live up to today? Over time, that data is powerful.
+

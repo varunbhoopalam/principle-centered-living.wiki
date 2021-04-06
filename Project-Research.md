@@ -10,6 +10,8 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 
 * The biggest incentive to living a principle centered life is to be happy with your actions and decisions and be free of regret
 
+* Personal goals set from the foundation of your values and principles are more likely to be meaningful to the individual and more likely to be achieved.
+
 ### Assumptions
 
 * People want to live a principle-centered life

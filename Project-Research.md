@@ -16,7 +16,7 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 
 * People want to live a principle-centered life
 
-* People often don't act by their values and principles
+* People feel that they often don't act by their values and principles or aren't able to act on them.
 
 * People's values change over time but their principles remain the same
 

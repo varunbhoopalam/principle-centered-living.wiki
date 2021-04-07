@@ -12,6 +12,8 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 
 * Personal goals set from the foundation of your values and principles are more likely to be meaningful to the individual and more likely to be achieved.
 
+* The question "What is important to you?" is much easier to answer than "What are your principles and values?" Answering the question of what is important to you is an entry point to finding your principles and values. 
+
 ### Assumptions
 
 * People want to live a principle-centered life
@@ -19,6 +21,8 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 * People feel that they often don't act by their values and principles or aren't able to act on them.
 
 * People's values change over time but their principles remain the same
+
+* People usually do not know what their principles and values are without reflection on it
 
 ### Questions
 

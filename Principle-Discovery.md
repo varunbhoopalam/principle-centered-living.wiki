@@ -20,3 +20,5 @@ Principle Discovery is meant to help people start on the journey to discover wha
 
 * User must end with a beginning list of principles and values
 * We persist the users data forever if they want to sign up
+* If a user doesn't make it through the principle discovery we need to know when they left in an attempt to create a feedback loop to understand why and act on it
+* We want to know if users improve their ability to act with their principle-center as a result of this tool. That means we may have to collect information from them about their relationship to principled-living before and after and during and at intervals, etc

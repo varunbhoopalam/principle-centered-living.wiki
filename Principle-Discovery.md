@@ -1,9 +1,10 @@
 # Principle Discovery
 
 ## Summary
-People often act in ways that they will regret driven by impulse, emotion, or habit. People would rather act pro-actively in line with what they believe in, their principles and values. The problem/barrier to entry is that people do not know what their principles and values are. 
-
 Principle Discovery is meant to help people start on the journey to discover what their principles and values are to help guide their decisions and live more in harmony with what they believe in.
+
+## Problem Hypothesis
+People often act in ways that they will regret driven by impulse, emotion, or habit. People would rather act pro-actively in line with what they believe in, their principles and values. The problem/barrier to entry is that people do not know what their principles and values are. 
 
 ## Hypothesis/Assumptions
 

@@ -1,6 +1,10 @@
-Do you ever find yourself regretting actions you've taken? Does this happen consistently?
+* Tell me about your day
 
-What do you believe in?
+* What are your beliefs? What do you live by? In what ways are those the same or different?
 
-Why do you believe in it?
+* How do you imagine your life would be different if what you lived by and what you believed in were the same thing? Is this something you would want?
+
+* How would you think you know if you are living by what you believe in?
+
+* What are you thinking about when you go about your day? Any themes?
 

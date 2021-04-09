@@ -22,3 +22,6 @@ What do I already know that can give evidence one way or another?
 What resources on the web can I turn to to uncover more about this?
 
 ### Research/Notes/Interviews/Etc.
+
+**First and Second Interview takeaways**
+M + D did not feel that the premise of this research applied to them. D was not action oriented but outcome oriented and felt that the actions were not as important as the outcomes. M believed themselves to be a very careful, thoughtful person in the first place and seemed to act to their beliefs. M would find it valuable to have more clarity about how they have changed over time.

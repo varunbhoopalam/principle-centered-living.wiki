@@ -8,3 +8,4 @@
 
 * What are you thinking about when you go about your day? Any themes?
 
+* In what ways have your beliefs or values changed over time? Do you wish you had more clarity around this? Why?

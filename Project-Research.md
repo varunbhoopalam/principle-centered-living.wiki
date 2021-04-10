@@ -1,5 +1,11 @@
 The purpose of this page is to outline and document **hypothesis** and **assumptions**. I hope we continue to learn by testing hypothesis, uncovering assumptions, and growing our understanding of principled-living in people's lives.
 
+TODO
+
+Group hypothesis and assumptions together into similar clusters
+
+Try to have have targeted, focused conversations
+
 ### Hypothesis
 
 * Communities help with lifestyle changes
@@ -13,6 +19,8 @@ The purpose of this page is to outline and document **hypothesis** and **assumpt
 * Personal goals set from the foundation of your values and principles are more likely to be meaningful to the individual and more likely to be achieved.
 
 * The question "What is important to you?" is much easier to answer than "What are your principles and values?" Answering the question of what is important to you is an entry point to finding your principles and values. 
+
+* People do not give themselves time or have the habits to reflect on their life and their principles. This is an inefficiency in today's fast paced society. People benefit from this activity and would want this.
 
 ### Assumptions
 

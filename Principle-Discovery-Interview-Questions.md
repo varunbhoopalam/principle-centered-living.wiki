@@ -1,3 +1,5 @@
+Try to have have targeted, focused conversations
+
 * Tell me about your day
 
 * What are your beliefs? What do you live by? In what ways are those the same or different?

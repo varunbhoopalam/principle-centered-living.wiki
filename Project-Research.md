@@ -1,12 +1,8 @@
 The purpose of this page is to outline and document **hypothesis** and **assumptions**. I hope we continue to learn by testing hypothesis, uncovering assumptions, and growing our understanding of principled-living in people's lives.
 
-TODO
+Hypothesis and assumptions are grouped together in similar clusters.
 
-Group hypothesis and assumptions together into similar clusters
-
-Try to have have targeted, focused conversations
-
-### Hypothesis
+## Hypothesis
 
 * Communities help with lifestyle changes
 

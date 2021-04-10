@@ -2,7 +2,8 @@ Hypothesis:
 Most people do not give themselves time or have built the habits to reflect on their life and their principles. This is an inefficiency in today's fast paced society. People benefit from this activity and would want this.
 
 Questions:
-* What is self-reflection?
+* What is self-reflection for you?
+* What triggers you to have time for self-reflection?
 * How do you self-reflect?
 * How do you think you "should" self-reflect? Why?
 * How often do you self-reflect?

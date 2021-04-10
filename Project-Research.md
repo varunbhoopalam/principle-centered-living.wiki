@@ -21,8 +21,6 @@ Try to have have targeted, focused conversations
 * The question "What is important to you?" is much easier to answer than "What are your principles and values?" Answering the question of what is important to you is an entry point to finding your principles and values. 
 
 * People do not give themselves time or have the habits to reflect on their life and their principles. This is an inefficiency in today's fast paced society. People benefit from this activity and would want this.
-  * How do we build the habit of self reflection? What is the trigger and reward in the self-reflection routine?
-
 
 ### Assumptions
 
@@ -40,7 +38,10 @@ Try to have have targeted, focused conversations
 * How do we learn from each other about principled-living?
 
 * How do we help each other live principle-centered lives?
+ 
+* How do we build the habit of self reflection? What is the trigger and reward in the self-reflection routine?
 
+* What defines progress in self-reflection/principled living?
 
 ### Jumbled up notes/thoughts - Probably can be turned into an assumption/hypothesis/question or deleted or moved somewhere else
 
